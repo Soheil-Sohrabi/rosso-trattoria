@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rosso Trattoria — Wood-fired Neapolitan pizza in Coventry</title>
+  <meta name="description" content="Rosso Trattoria: Neapolitan pizza with 48-hour dough, San Marzano tomato and fior di latte, baked for 90 seconds in a wood-fired oven. Book a table on Spon Street, Coventry.">
+  <meta name="theme-color" content="#0d0a08">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/cormorant-semibold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/models/margherita.glb" as="fetch" crossorigin>
+  <link rel="stylesheet" href="/src/style.css">
+  <link rel="canonical" href="https://rosso-trattoria-soheil.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Rosso Trattoria">
+  <meta property="og:title" content="Rosso Trattoria | Website by Soheil Sohrabi">
+  <meta property="og:description" content="Luxury Italian restaurant site built around real 3D food scans: a pizza on a marble stand cuts into slices as you scroll, and the menu is a 3D carousel of plates.">
+  <meta property="og:url" content="https://rosso-trattoria-soheil.netlify.app/">
+  <meta property="og:image" content="https://soheilsohrabi.com/assets/og/rosso-trattoria.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rosso Trattoria website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rosso Trattoria | Website by Soheil Sohrabi">
+  <meta name="twitter:description" content="Luxury Italian restaurant site built around real 3D food scans: a pizza on a marble stand cuts into slices as you scroll, and the menu is a 3D carousel of plates.">
+  <meta name="twitter:image" content="https://soheilsohrabi.com/assets/og/rosso-trattoria.jpg">
+</head>
+<body class="is-loading">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="loader" aria-hidden="true">
+    <div class="loader__ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" /></svg><span class="loader__mark">R</span></div>
+    <p class="loader__brand">Rosso <em>Trattoria</em></p>
+    <p class="loader__line"><span>coded</span> <span>&amp;</span> <span>maintained</span> <span>by</span></p>
+    <p class="loader__name">Soheil Sohrabi</p>
+  </div>
+
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#top" aria-label="Rosso Trattoria, home"><span>Rosso</span><small>Trattoria · Pizzeria</small></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#top">Home</a>
+      <a href="#story">Our story</a>
+      <a href="#menu">Menu</a>
+      <a href="#reserve">Visit</a>
+    </nav>
+    <a class="btn btn--gold nav__cta" href="#reserve">Reserve a table</a>
+    <button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+  </header>
+  <div class="drawer" id="drawer" hidden>
+    <a href="#top">Home</a><a href="#story">Our story</a><a href="#menu">Menu</a><a href="#reserve">Visit</a>
+    <a class="btn btn--gold" href="#reserve">Reserve a table</a>
+  </div>
+
+  <main id="main">
+    <!-- HERO: sticky scene; scrolling takes the pizza apart layer by layer -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__stage">
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="arch" aria-hidden="true"><div class="arch__inner"></div></div>
+
+        <div class="hero__copy">
+          <p class="eyebrow"><span></span>Neapolitan pizzeria · Coventry</p>
+          <h1 id="hero-title">Experience the<br><em>taste of Naples</em></h1>
+          <p class="hero__lede">Dough rested for 48 hours, San Marzano tomato and fior di latte, baked for 90 seconds at 450&nbsp;°C in our wood-fired oven.</p>
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="#reserve">Reserve a table</a>
+            <a class="btn btn--line" href="#menu">See the menu</a>
+          </div>
+        </div>
+
+        <canvas class="hero__canvas" aria-hidden="true"></canvas>
+
+        <ol class="labels" aria-label="What goes into a Rosso margherita">
+          <li data-i="3"><b>Fresh basil</b><span>picked each morning</span></li>
+          <li data-i="2"><b>Fior di latte</b><span>torn by hand</span></li>
+          <li data-i="1"><b>San Marzano tomato</b><span>crushed, never cooked</span></li>
+          <li data-i="0"><b>48-hour dough</b><span>type 00 flour, sea salt</span></li>
+        </ol>
+
+        <div class="hero__after">
+          <p class="eyebrow"><span></span>Four things, nothing else</p>
+          <p class="hero__after-title">Simple, <em>slow</em>, honest.</p>
+          <p>No shortcuts and no freezer: four things on a plate, done properly.</p>
+        </div>
+
+        <a class="scroll-cue" href="#story" aria-label="Scroll down"><span></span></a>
+      </div>
+    </section>
+
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="wrap story__grid">
+        <div>
+          <p class="eyebrow"><span></span>Our story</p>
+          <h2 id="story-title" class="h2">A Naples kitchen on <em>Spon Street</em></h2>
+        </div>
+        <div class="story__text">
+          <p class="lead">We cook the way it is done in Naples: a soft, blistered crust, a few good things on top and an oven hotter than any kitchen should be.</p>
+          <p>The dough is mixed every morning and rests for two days before it meets the fire. Tomatoes come from the slopes of Vesuvius, the mozzarella from a small dairy in Campania, and the wine list is short and all Italian.</p>
+        </div>
+        <ul class="stats" aria-label="Rosso in numbers">
+          <li><b data-count="48">48</b><span>hours of resting dough</span></li>
+          <li><b data-count="450">450</b><span>°C in the wood-fired oven</span></li>
+          <li><b data-count="90">90</b><span>seconds from peel to plate</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+            <div class="wrap menu__head">
+        <p class="eyebrow eyebrow--center"><span></span>Our menu<span></span></p>
+        <h2 id="menu-title" class="h2">Handcrafted <em>pizze</em></h2>
+      </div>
+
+      <div class="flow" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Pizzas. Use the arrow keys to browse.">
+        <canvas class="flow__canvas" aria-hidden="true"></canvas>
+        <button class="flow__btn flow__btn--prev" type="button" aria-label="Previous pizza">&#8249;</button>
+        <button class="flow__btn flow__btn--next" type="button" aria-label="Next pizza">&#8250;</button>
+      </div>
+
+      <div class="dish" aria-live="polite">
+        <p class="dish__cat"></p>
+        <h3 class="dish__name"></h3>
+        <p class="dish__desc"></p>
+        <p class="dish__price"></p>
+      </div>
+
+      <div class="cats" role="tablist" aria-label="Menu categories"></div>
+    </section>
+
+    <section class="reserve" id="reserve" aria-labelledby="reserve-title">
+      <img class="reserve__bg" src="/img/room/photo-f149214075.webp" srcset="/img/room/photo-f149214075-960.webp 960w, /img/room/photo-f149214075.webp 1280w" sizes="100vw" width="1280" height="1113" alt="A dining room laid for dinner, with red drapes and warm wall lamps" loading="lazy" decoding="async">
+      <div class="wrap reserve__grid">
+        <div class="reserve__copy">
+          <p class="eyebrow"><span></span>Visit us</p>
+          <h2 id="reserve-title" class="h2">Make a <em>reservation</em></h2>
+          <dl class="visit">
+            <div><dt>Where</dt><dd>Spon Street, Coventry city centre</dd></div>
+            <div><dt>Open</dt><dd>Tue–Sun, 12:00–22:30 <small>Closed on Mondays</small></dd></div>
+            <div><dt>Groups</dt><dd>Up to 24 guests in the back room</dd></div>
+          </dl>
+        </div>
+        <form class="book" novalidate>
+          <p class="book__title">Book a table</p>
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <div class="book__row">
+            <label>Date<input name="date" type="date" required></label>
+            <label>Time<select name="time" required></select></label>
+          </div>
+          <div class="book__row">
+            <label>Guests<select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          </div>
+          <button class="btn btn--gold btn--wide" type="submit">Reserve a table</button>
+          <p class="book__msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__grid">
+      <p class="foot__logo">Rosso <em>Trattoria</em></p>
+      <p class="foot__credit">Designed, coded &amp; maintained by <a href="https://soheilsohrabi.com" target="_blank" rel="noopener"><strong>Soheil Sohrabi</strong></a></p>
+      <p class="foot__small">A portfolio concept: Rosso is not a real restaurant. Dining-room photo: rulenumberone2, CC BY 2.0, via Wikimedia Commons. 3D scans via Sketchfab, CC BY 4.0: <a href="https://sketchfab.com/3d-models/058dc197d2b5417a8f178cca22324442" target="_blank" rel="noopener">Pizza Margherita</a> by yoshimura.manufacturing, <a href="https://sketchfab.com/3d-models/25837c82537c46e3ade674e0b8e99864" target="_blank" rel="noopener">Mint Leaves</a> by Zinaida.Kovrova, <a href="https://sketchfab.com/3d-models/744437e196614170874c79dbde5e0068" target="_blank" rel="noopener">Salami Pizza</a> by mrfunnysheep, <a href="https://sketchfab.com/3d-models/40d50989fec1460f8838b608d999ccd0" target="_blank" rel="noopener">Pizza</a> by rigsters, <a href="https://sketchfab.com/3d-models/d9c6a775c0b2445a9c157140056a074c" target="_blank" rel="noopener">Pepperoni and Spinach Pizza</a> by urbanmasque, <a href="https://sketchfab.com/3d-models/29832125251a44939fae1a21a3288f88" target="_blank" rel="noopener">Pizza “BigBoss”</a> by ponomarovmax, <a href="https://sketchfab.com/3d-models/2443db3e29c64b03853685872c15ae00" target="_blank" rel="noopener">Pizza Realistic</a> by neshallads, <a href="https://sketchfab.com/3d-models/01e9b3bcc92545f1a2fd713c11cbc4c9" target="_blank" rel="noopener">Cherry Tomato</a> by moshecaine, <a href="https://sketchfab.com/3d-models/65c61cd8b9be4d7eb66c201833cb7765" target="_blank" rel="noopener">Garlic</a> by meerschaumdigital, <a href="https://sketchfab.com/3d-models/ad6a40bbcf50435bbd41411ece4b9dbe" target="_blank" rel="noopener">Red Wine Glass</a> by risteralline.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
